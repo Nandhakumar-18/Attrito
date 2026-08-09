@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sensitive config — DO NOT COMMIT
+backend/email_config.json
+backend/sms_config.json
+
+# User data & databases (per-user private data)
+model/user_dbs/
+model/users.json
+model/*.pkl
+model/*.csv
+model/*.xlsx
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.bak

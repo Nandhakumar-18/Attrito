@@ -1,0 +1,2 @@
+# This file ensures git tracks the model directory structure
+# Actual model files (.pkl, .json, .csv) and user databases are gitignored
